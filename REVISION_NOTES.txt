@@ -1,0 +1,17 @@
+SENTINEL-E - paquete revisado
+
+Cambios preventivos incluidos:
+- Se retiró gradle/gradle-daemon-jvm.properties porque fijaba la JVM de Gradle en Java 25. Esto puede provocar incompatibilidades con la JVM configurada en Android Studio. El proyecto usará la JVM Gradle seleccionada en Android Studio.
+- Se restauró el permiso de ejecución del script gradlew para entornos compatibles con Unix/Linux/macOS.
+- Se conservaron las pantallas, recursos, navegación y código originales del proyecto.
+
+Validaciones realizadas:
+- Se revisó que las 24 pantallas declaradas en nav_graph.xml tengan su imagen drawable correspondiente.
+- No se pudo completar assembleDebug en este entorno porque Gradle intentó descargar gradle-9.6.0 y no hay conexión de red disponible.
+- Por ello, este ZIP no debe considerarse una compilación verificada ni se puede afirmar que el error de ejecución esté resuelto sin ejecutar la app en Android Studio y revisar Logcat.
+
+Abrir:
+1. Extraer el ZIP.
+2. En Android Studio, elegir Open y seleccionar la carpeta SENTINELE.
+3. Esperar la sincronización de Gradle.
+4. Ejecutar la app.

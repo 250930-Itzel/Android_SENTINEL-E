@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.sentinel_e.ui.auth.LoginFragment"
+        android:label="@string/login_title"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_recoveryPasswordFragment"
+            app:destination="@id/recoveryPasswordFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_createAccountFragment"
+            app:destination="@id/createAccountFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_menuFragment"
+            app:destination="@id/menuFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/recoveryPasswordFragment"
+        android:name="com.example.sentinel_e.ui.auth.RecoveryPasswordFragment"
+        android:label="Recuperar contraseña"
+        tools:layout="@layout/fragment_recovery_password" />
+
+    <fragment
+        android:id="@+id/createAccountFragment"
+        android:name="com.example.sentinel_e.ui.auth.CreateAccountFragment"
+        android:label="Crear cuenta"
+        tools:layout="@layout/fragment_create_account">
+        <argument
+            android:name="imageResourceName"
+            android:defaultValue="create_account_frame"
+            app:argType="string" />
+        <argument
+            android:name="contentDescription"
+            android:defaultValue="Crear cuenta, diseño original de Página 1 de SENTINEL-E"
+            app:argType="string" />
+    </fragment>
+
+    <fragment android:id="@+id/menuFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Menú" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="menu_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Menú, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/gpsFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Ubicación" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="gps_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Ubicación GPS, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/emergencyCallFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Emergencia" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="emergency_call_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Llamada de emergencia, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/profileFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Perfil" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="profile_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Perfil, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/moreInformationFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Información" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="more_information_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Información, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/chatbotFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Chatbot" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="chatbot_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Chatbot, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/emergencyTeamsFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Equipos de emergencia" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="emergency_teams_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Equipos de emergencia, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/emergencyTypesFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Tipos de emergencia" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="emergency_types_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Tipos de emergencia, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/settingsFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Ajustes" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="settings_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Ajustes, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/civilProtectionFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Protección Civil" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="civil_protection_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Protección Civil, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/landslideFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Derrumbes" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="landslide_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Derrumbes, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/highRiverFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Río Alto" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="high_river_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Río Alto, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/medicalServicesFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Servicios Médicos" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="medical_services_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Servicios Médicos, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/floodsFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Inundaciones" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="floods_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Inundaciones, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/wildfiresFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Incendios" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="wildfires_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Incendios, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/lightningStormFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Tormenta Eléctrica" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="lightning_storm_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Tormenta eléctrica, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/policeFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Policía" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="police_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Policía, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/firefightersFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Bomberos" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="firefighters_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Bomberos, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/redCrossFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Cruz Roja" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="red_cross_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Cruz Roja, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/termsConditionsFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Términos y condiciones" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="terms_conditions_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Términos y condiciones, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/editProfileFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Editar perfil" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="edit_profile_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Editar perfil, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/updateInformationFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Actualizar información" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="update_information_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Actualizar información, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+    <fragment android:id="@+id/userGuideFragment" android:name="com.example.sentinel_e.ui.screens.FigmaFrameFragment" android:label="Modo de uso" tools:layout="@layout/fragment_figma_frame">
+        <argument android:name="imageResourceName" android:defaultValue="user_guide_frame" app:argType="string" />
+        <argument android:name="contentDescription" android:defaultValue="Modo de uso, diseño original de Página 1 de SENTINEL-E" app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/FirstFragment"
+        android:name="com.example.sentinel_e.FirstFragment"
+        android:label="@string/first_fragment_label"
+        tools:layout="@layout/fragment_first">
+
+        <action
+            android:id="@+id/action_FirstFragment_to_SecondFragment"
+            app:destination="@id/SecondFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/SecondFragment"
+        android:name="com.example.sentinel_e.SecondFragment"
+        android:label="@string/second_fragment_label"
+        tools:layout="@layout/fragment_second">
+
+        <action
+            android:id="@+id/action_SecondFragment_to_FirstFragment"
+            app:destination="@id/FirstFragment" />
+    </fragment>
+</navigation>
